@@ -1,0 +1,29 @@
+{
+  "_captured_at": "2026-08-15T06:05:00Z",
+  "_captured_run_id": "r_5ee86a55445042d3a53fe70e99a21430",
+  "status": "ok",
+  "exit_code": 1,
+  "log_contains": [
+    "NOTE: Wrote crsp.dsf (10 rows, 3 columns).",
+    "NOTE: Wrote crsp.dsi (5 rows, 3 columns).",
+    "NOTE: Wrote crsp.msf (6 rows, 3 columns).",
+    "NOTE: Wrote crsp.msi (3 rows, 3 columns).",
+    "NOTE: PROC PRINT completed: 2 observations printed, 6 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {
+    "parse_errors": [],
+    "parse_warnings": [],
+    "runtime_errors": [],
+    "runtime_warnings": [
+      "The variable RUN in the DROP, KEEP, or RENAME list has never been referenced.",
+      "The variable RUN in the DROP, KEEP, or RENAME list has never been referenced.",
+      "The variable RUN in the DROP, KEEP, or RENAME list has never been referenced.",
+      "The variable RUN in the DROP, KEEP, or RENAME list has never been referenced.",
+      "The variable RUN in the DROP, KEEP, or RENAME list has never been referenced.",
+      "The variable RUN in the DROP, KEEP, or RENAME list has never been referenced.",
+      "The variable RUN in the DROP, KEEP, or RENAME list has never been referenced.",
+      "The variable RUN in the DROP, KEEP, or RENAME list has never been referenced."
+    ]
+  }
+}

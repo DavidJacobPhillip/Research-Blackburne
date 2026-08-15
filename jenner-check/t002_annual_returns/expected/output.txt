@@ -1,0 +1,10 @@
+                                           GM Monthly 01/29/2016 - 12/30/2016
+
+  Obs  _TYPE_  _FREQ_   LOG_RET_SUM  ANNUAL_RETURN
+    1       0      12  0.1319236559   0.3549512062
+
+                                           GM Daily sample (20 trading days)
+
+  Obs  _TYPE_  _FREQ_    LOG_RET_SUM  ANNUAL_RETURN
+    1       0      20  -0.0180244302  -0.0406533358
+

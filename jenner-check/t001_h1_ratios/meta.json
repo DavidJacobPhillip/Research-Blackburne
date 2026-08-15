@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_h1_ratios",
+  "source_file": "h1_ratios/homework1.sas",
+  "source_blob_sha": "7e810f6c4f36edb3009b2a5de89e181dbb8bcb5d",
+  "source_commit": "1b02ba64c7daf763350f33869dcc7381d2725099",
+  "notes": "Computes 12 financial ratios (AR turnover, ROA, profit margin, inventory turnover, depreciable life, etc.) from Compustat fundamentals for AAPL/MSFT/DELL 2015-2019. Original script called %getcompfunda against a WRDS-licensed comp.funda/names/company libname; substituted with the 15 rows sampled directly from the repo's own committed h1_ratios/compdata.csv (the captured real output of that same macro), inlined as DATALINES. The ratio-calculation DATA step and PROC PRINT run unmodified."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_hanlon_btd",
+  "source_file": "h2_hanlon/h2.sas",
+  "source_blob_sha": "8f0f145e52a619871fdb8cad0d4b70e95b53d91b",
+  "source_commit": "1b02ba64c7daf763350f33869dcc7381d2725099",
+  "notes": "Replicates the core empirical machinery of the repo's Hanlon book-tax-differences replication: ratio construction (PTBI, PTBI_AHEAD, PTCF, DTE, CURTAX, ROE, BM, ETR, LEVERAGE), USA/industry/loss filters, %winsor (from macros/hanlon_paper/Winsorize_Macro.sas, inlined), then PROC MEANS, PROC CORR (Pearson+Spearman), and PROC REG (Table 1 and Table 3 Panel A of the original). Original started from %getcompfunda (WRDS Compustat) and derived avg_at/PTBI_AHEAD via a self-referencing lag-and-lead DATA step over the raw panel; substituted with 8 mock firm-year rows (3 firms, already carrying avg_at/ptbi_lead/mii_lead/avg_at_lead the way that lag-and-lead step would have produced them) so the DOWNSTREAM ratio/filter/winsorize/regression logic -- the actual empirical content -- runs unmodified. Table 3 Panel B, Table 4, and the quintile-grouping tables (which repeat the same PROC REG/MEANS pattern on IS_LNBTD/IS_LPBTD interaction terms) were left out to keep the bundle focused."
+}
