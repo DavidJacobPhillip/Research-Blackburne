@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-08-15T05:58:00Z",
+  "_captured_run_id": "r_e42a8450c05a404bbb9cee00766d2f0f",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote raw_ratios (12 rows, 2 columns).",
+    "NOTE: PROC SORT statement used.",
+    "NOTE: Output dataset xtemp_pctl has 1 observations and 3 variables.",
+    "NOTE: Wrote ratios_winsorized (12 rows, 2 columns).",
+    "NOTE: PROC PRINT completed: 12 observations printed, 2 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {
+    "parse_errors": [],
+    "parse_warnings": [],
+    "runtime_errors": [],
+    "runtime_warnings": []
+  }
+}

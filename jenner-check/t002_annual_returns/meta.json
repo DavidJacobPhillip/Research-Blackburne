@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_annual_returns",
+  "source_file": "h3_annual_returns/h3_annual_returns.sas",
+  "source_blob_sha": "c4e22372aab99cd6e6248c4151497d3c419c954e",
+  "source_commit": "1b02ba64c7daf763350f33869dcc7381d2725099",
+  "notes": "Computes an annualized return from summed log-returns (10**sum(log10(1+RET)) - 1) for GM, monthly and daily. Original read CRSP.msf/CRSP.dsf, WRDS-licensed librefs; substituted with a small inline DATALINES sample of realistic monthly (12 obs) and daily (20 obs) returns in the same PERMNO/DATE/RET layout. Trimmed to GM only (the LULU block in the original repeats the identical logic against a second PERMNO) to keep the bundle focused on one technique."
+}

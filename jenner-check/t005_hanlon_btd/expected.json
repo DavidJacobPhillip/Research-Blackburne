@@ -1,0 +1,22 @@
+{
+  "_captured_at": "2026-08-15T06:20:00Z",
+  "_captured_run_id": "r_285de10ce788418f98e263f23851c8d4",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote all_vars (8 rows, 26 columns).",
+    "NOTE: Wrote filter_ratios (6 rows, 42 columns).",
+    "NOTE: PROC SORT statement used.",
+    "NOTE: Wrote ratios_winsorized (6 rows, 42 columns).",
+    "NOTE: PROC MEANS statement used.",
+    "NOTE: PROC CORR data=ratios_winsorized",
+    "NOTE: PROC REG data=ratios_winsorized"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {
+    "parse_errors": [],
+    "parse_warnings": [],
+    "runtime_errors": [],
+    "runtime_warnings": []
+  }
+}

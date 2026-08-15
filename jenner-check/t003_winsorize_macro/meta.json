@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_winsorize_macro",
+  "source_file": "macros/hanlon_paper/Winsorize_Macro.sas",
+  "source_blob_sha": "537489011bf26b5a46bd7af2570e47397c11bb12",
+  "source_commit": "1b02ba64c7daf763350f33869dcc7381d2725099",
+  "notes": "The %winsor macro (PROC UNIVARIATE percentiles + array-based clipping) is copied byte-for-byte from the repo. The repo's only caller is deep inside h2.sas, which itself depends on WRDS Compustat data; this bundle adds a small direct caller with mock ratio data containing two deliberate outliers (5.412 and -3.220) to exercise the winsorizing logic itself at the 10th/90th percentiles."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_buynhold_returns",
+  "source_file": "h4_buy_and_hold_returns/testmacro.sas",
+  "source_blob_sha": "8a9b115f33129a66dea2ce6125d4e6f811954a9c",
+  "source_commit": "1b02ba64c7daf763350f33869dcc7381d2725099",
+  "notes": "Calls %Daily_BHAR / %Monthly_BHAR (macros/BuyNHoldAbnormRets.sas, blob 79afc890efc98e1da4e89e0ce5dbf23f45cfff4f, inlined byte-for-byte since bundles cannot %include a sibling file) for the same two PERMNOs (12369 = GM, 92203 = Lululemon) the repo's own testmacro.sas passes in. Original read CRSP.dsf/dsi/msf/msi, WRDS-licensed librefs; substituted with libname crsp (work) and small inline DATALINES populating those four table names with realistic PERMNO/DATE/RET/ewretd/vwretd rows. Note: the macro's own KEEP statements are missing a semicolon before RUN (keep PERMNO STOCK_RET<NEWLINE>run;) -- this is the author's own pre-existing quirk, reproduced unmodified from their macro; the repo's own captured testmacro.log shows the identical WARNING under real SAS 9.4."
+}
